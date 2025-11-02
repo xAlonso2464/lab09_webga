@@ -1,0 +1,42 @@
+"node_modules/\n.next/\n.vercel/\n.env\n.env.local\n.env.*.local\n.DS_Store\nnpm-debug.log*\nyarn-debug.log*\nyarn-error.log*\npnpm-debug.log*\n/.turbo\n/.cache\ncoverage/\ndist/\nbuild/\n.vscode/\n.idea/\n*.log\n*.pem\n*.crt\n" 
+
+
+# Node / Next.js
+node_modules/
+.next/
+.out/
+dist/
+build/
+.cache/
+.turbo/
+.vercel/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Coverage / reports
+coverage/
+
+# Locks (si no usas alguno específico)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Certs (por si los usaste en dev)
+*.pem
+*.crt
